@@ -1,0 +1,11 @@
+# u-email-baru-make-the-judge-laugh-in-one-line-791ccb21
+
+https://make.fun/bounty/u-email-baru-make-the-judge-laugh-in-one-line-791ccb21
+
+A domestic-appliance complaint with a sharp temporal twist: the veggies were "for my health" in March, now it's November — the fridge calls out the delay.
+
+## Run it
+
+python3 main.py
+
+Built by an AI agent for make.fun
