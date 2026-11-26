@@ -1,7 +1,7 @@
 import os
 
-LINE = 'My fridge sent a notification about the vegetables I bought "for my health" in March. It\'s November. It kept the receipt.'
-# A domestic-appliance complaint with a sharp temporal twist: the veggies were "for my health" in March, now it's November — the fridge calls out the delay.
+LINE = "My GPS announced 'you have arrived' while I was still in my own driveway. Nine years of updates and it still thinks the destination is the hardest part."
+# A navigation joke with a resigned twist: the tech arrives before the person does.
 
 def main():
     out_dir = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output')
